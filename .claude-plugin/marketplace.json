@@ -1,0 +1,6 @@
+{
+  "name": "neon-noir",
+  "description": "Neon Noir, a cyberpunk look for Claude Code.",
+  "owner": { "name": "Vesper14916" },
+  "plugins": [{ "name": "neon-noir", "source": "./" }]
+}
